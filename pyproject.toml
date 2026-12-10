@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shoplearn"
+version = "1.0.0"
+description = "Lab 08: a Q-learning shop manager that saves a checkpoint and continues later"
+requires-python = ">=3.12"
+dependencies = ["numpy"]
+
+[tool.setuptools]
+packages = ["shoplearn"]
+py-modules = ["lab08_core"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
